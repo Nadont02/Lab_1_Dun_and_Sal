@@ -1,0 +1,41 @@
+﻿<Window x:Class="Lab_1_Dun_and_Sal.MainWindow"
+        xmlns:local="clr-namespace:Lab_1_Dun_and_Sal"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Вычисление Z" Height="500" Width="600"
+        WindowStartupLocation="CenterScreen">
+
+    <ScrollViewer>
+        <StackPanel Margin="10">
+            <TextBlock Text="Введите параметры:" FontWeight="Bold" Margin="0,0,0,10"/>
+
+
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                <TextBlock Text="N:" Width="30"/>
+                <TextBox x:Name="txtN" Width="100" Margin="5"/>
+                <TextBlock Text="K:" Width="30" Margin="10,0,0,0"/>
+                <TextBox x:Name="txtK" Width="100" Margin="5"/>
+            </StackPanel>
+
+
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                <TextBlock Text="x:" Width="30"/>
+                <TextBox x:Name="txtX" Width="100" Margin="5"/>
+                <TextBlock Text="y:" Width="30" Margin="10,0,0,0"/>
+                <TextBox x:Name="txtY" Width="100" Margin="5"/>
+            </StackPanel>
+
+
+            <Button x:Name="btnGenerate" Content="Сгенерировать поля ввода массивов" Click="btnGenerate_Click" Margin="0,0,0,15"/>
+
+
+            <StackPanel x:Name="panelArrays" Margin="0,0,0,15"/>
+
+
+            <Button x:Name="btnCalculate" Content="Вычислить Z" Click="btnCalculate_Click"/>
+
+
+            <TextBlock x:Name="txtResult" Margin="0,15,0,0" FontSize="16" Foreground="Blue"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>
